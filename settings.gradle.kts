@@ -1,2 +1,1 @@
-rootProject.name = "wiseSaying2508-2nd"
-
+rootProject.name = "wiseSayingTDD2508"
